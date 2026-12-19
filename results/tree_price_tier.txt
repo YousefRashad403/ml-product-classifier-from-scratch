@@ -1,0 +1,54 @@
+Decision Tree (max depth = 4)
+Target: Price tier (EGP)  Low <= 271 < Medium <= 797 < High
+
+Accuracy (test) = 96.50%   Macro F1 = 0.965
+
+Class        Precision   Recall     F1  Support
+Low               0.96     0.98   0.97      132
+Medium            0.95     0.95   0.95      128
+High              0.99     0.97   0.98      140
+
+Tree rules:
+if cost <= 338.87:
+|   if cost <= 124.26:
+|   |   if cost <= 116.40:
+|   |   |   if cost <= 101.13:
+|   |   |   |   -> Low  (n=384)
+|   |   |   else:  # cost > 101.13
+|   |   |   |   -> Low  (n=78)
+|   |   else:  # cost > 116.40
+|   |   |   if brand_Nike <= 0.50:
+|   |   |   |   -> Low  (n=36)
+|   |   |   else:  # brand_Nike > 0.50
+|   |   |   |   -> Medium  (n=10)
+|   else:  # cost > 124.26
+|   |   if brand_Local <= 0.50:
+|   |   |   if cost <= 301.34:
+|   |   |   |   -> Medium  (n=373)
+|   |   |   else:  # cost > 301.34
+|   |   |   |   -> Medium  (n=44)
+|   |   else:  # brand_Local > 0.50
+|   |   |   if cost <= 172.03:
+|   |   |   |   -> Low  (n=48)
+|   |   |   else:  # cost > 172.03
+|   |   |   |   -> Medium  (n=64)
+else:  # cost > 338.87
+|   if cost <= 475.74:
+|   |   if brand_Local <= 0.50:
+|   |   |   if cost <= 381.12:
+|   |   |   |   -> High  (n=36)
+|   |   |   else:  # cost > 381.12
+|   |   |   |   -> High  (n=73)
+|   |   else:  # brand_Local > 0.50
+|   |   |   if quantity_sold <= 46.00:
+|   |   |   |   -> High  (n=1)
+|   |   |   else:  # quantity_sold > 46.00
+|   |   |   |   -> Medium  (n=25)
+|   else:  # cost > 475.74
+|   |   if quantity_sold <= 295.00:
+|   |   |   if cost <= 549.03:
+|   |   |   |   -> High  (n=60)
+|   |   |   else:  # cost > 549.03
+|   |   |   |   -> High  (n=362)
+|   |   else:  # quantity_sold > 295.00
+|   |   |   -> High  (n=6)

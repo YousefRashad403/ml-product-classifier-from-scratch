@@ -1,0 +1,19 @@
+Comparison on the same test set
+Target: Sales level (units)  Slow <= 113 < Average <= 255 < Best-seller
+
+Decision Tree (depth=4): acc 66.25%, F1 0.657
+KNN (k=5):                acc 62.50%, F1 0.620
+
+Higher accuracy: Decision Tree
+
+--- Decision Tree ---
+Class        Precision   Recall     F1  Support
+Slow              0.78     0.72   0.75      148
+Average           0.47     0.52   0.49      118
+Best-seller       0.73     0.72   0.73      134
+
+--- KNN ---
+Class        Precision   Recall     F1  Support
+Slow              0.78     0.69   0.73      148
+Average           0.41     0.47   0.43      118
+Best-seller       0.69     0.69   0.69      134

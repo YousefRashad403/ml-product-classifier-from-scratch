@@ -1,0 +1,31 @@
+KNN - best k search (validation split of training data)
+Target: Sales level (units)  Slow <= 113 < Average <= 255 < Best-seller
+
+k=1   val acc = 0.581
+k=2   val acc = 0.581
+k=3   val acc = 0.581
+k=4   val acc = 0.603
+k=5   val acc = 0.613
+k=6   val acc = 0.619
+k=7   val acc = 0.606
+k=8   val acc = 0.603
+k=9   val acc = 0.606
+k=10  val acc = 0.619
+k=11  val acc = 0.622
+k=12  val acc = 0.613
+k=13  val acc = 0.613
+k=14  val acc = 0.600
+k=15  val acc = 0.613
+k=16  val acc = 0.591
+k=17  val acc = 0.594
+k=18  val acc = 0.591
+k=19  val acc = 0.609
+k=20  val acc = 0.588
+k=21  val acc = 0.594
+k=22  val acc = 0.594
+k=23  val acc = 0.591
+k=24  val acc = 0.594
+k=25  val acc = 0.588
+
+Best k = 11
+Test accuracy with k=11: 64.50%

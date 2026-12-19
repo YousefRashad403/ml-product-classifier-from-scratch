@@ -1,0 +1,31 @@
+KNN - best k search (validation split of training data)
+Target: Price tier (EGP)  Low <= 271 < Medium <= 797 < High
+
+k=1   val acc = 0.847
+k=2   val acc = 0.847
+k=3   val acc = 0.856
+k=4   val acc = 0.869
+k=5   val acc = 0.856
+k=6   val acc = 0.863
+k=7   val acc = 0.859
+k=8   val acc = 0.866
+k=9   val acc = 0.859
+k=10  val acc = 0.866
+k=11  val acc = 0.872
+k=12  val acc = 0.866
+k=13  val acc = 0.878
+k=14  val acc = 0.878
+k=15  val acc = 0.875
+k=16  val acc = 0.878
+k=17  val acc = 0.859
+k=18  val acc = 0.872
+k=19  val acc = 0.869
+k=20  val acc = 0.866
+k=21  val acc = 0.866
+k=22  val acc = 0.869
+k=23  val acc = 0.863
+k=24  val acc = 0.866
+k=25  val acc = 0.856
+
+Best k = 13
+Test accuracy with k=13: 86.25%

@@ -1,0 +1,19 @@
+Comparison on the same test set
+Target: Price tier (EGP)  Low <= 271 < Medium <= 797 < High
+
+Decision Tree (depth=4): acc 96.50%, F1 0.965
+KNN (k=5):                acc 86.75%, F1 0.866
+
+Higher accuracy: Decision Tree
+
+--- Decision Tree ---
+Class        Precision   Recall     F1  Support
+Low               0.96     0.98   0.97      132
+Medium            0.95     0.95   0.95      128
+High              0.99     0.97   0.98      140
+
+--- KNN ---
+Class        Precision   Recall     F1  Support
+Low               0.88     0.87   0.87      132
+Medium            0.79     0.80   0.80      128
+High              0.93     0.92   0.93      140

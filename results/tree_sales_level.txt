@@ -1,0 +1,57 @@
+Decision Tree (max depth = 4)
+Target: Sales level (units)  Slow <= 113 < Average <= 255 < Best-seller
+
+Accuracy (test) = 66.25%   Macro F1 = 0.657
+
+Class        Precision   Recall     F1  Support
+Slow              0.78     0.72   0.75      148
+Average           0.47     0.52   0.49      118
+Best-seller       0.73     0.72   0.73      134
+
+Tree rules:
+if price <= 538.71:
+|   if discount_pct <= 17.50:
+|   |   if price <= 218.38:
+|   |   |   if cat_Accessories <= 0.50:
+|   |   |   |   -> Best-seller  (n=202)
+|   |   |   else:  # cat_Accessories > 0.50
+|   |   |   |   -> Average  (n=92)
+|   |   else:  # price > 218.38
+|   |   |   if rating <= 3.85:
+|   |   |   |   -> Average  (n=139)
+|   |   |   else:  # rating > 3.85
+|   |   |   |   -> Average  (n=196)
+|   else:  # discount_pct > 17.50
+|   |   if rating <= 3.75:
+|   |   |   if price <= 134.00:
+|   |   |   |   -> Best-seller  (n=23)
+|   |   |   else:  # price > 134.00
+|   |   |   |   -> Best-seller  (n=73)
+|   |   else:  # rating > 3.75
+|   |   |   if price <= 415.74:
+|   |   |   |   -> Best-seller  (n=148)
+|   |   |   else:  # price > 415.74
+|   |   |   |   -> Best-seller  (n=31)
+else:  # price > 538.71
+|   if price <= 1366.40:
+|   |   if discount_pct <= 12.50:
+|   |   |   if rating <= 4.45:
+|   |   |   |   -> Slow  (n=185)
+|   |   |   else:  # rating > 4.45
+|   |   |   |   -> Average  (n=39)
+|   |   else:  # discount_pct > 12.50
+|   |   |   if rating <= 4.05:
+|   |   |   |   -> Slow  (n=111)
+|   |   |   else:  # rating > 4.05
+|   |   |   |   -> Average  (n=105)
+|   else:  # price > 1366.40
+|   |   if rating <= 4.55:
+|   |   |   if discount_pct <= 35.00:
+|   |   |   |   -> Slow  (n=183)
+|   |   |   else:  # discount_pct > 35.00
+|   |   |   |   -> Slow  (n=21)
+|   |   else:  # rating > 4.55
+|   |   |   if price <= 2011.87:
+|   |   |   |   -> Average  (n=31)
+|   |   |   else:  # price > 2011.87
+|   |   |   |   -> Slow  (n=21)

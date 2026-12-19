@@ -1,0 +1,9 @@
+KNN (k = 5, Euclidean distance, standardized features)
+Target: Price tier (EGP)  Low <= 271 < Medium <= 797 < High
+
+Accuracy (test) = 86.75%   Macro F1 = 0.866
+
+Class        Precision   Recall     F1  Support
+Low               0.88     0.87   0.87      132
+Medium            0.79     0.80   0.80      128
+High              0.93     0.92   0.93      140

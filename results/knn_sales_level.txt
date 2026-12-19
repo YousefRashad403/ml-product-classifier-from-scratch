@@ -1,0 +1,9 @@
+KNN (k = 5, Euclidean distance, standardized features)
+Target: Sales level (units)  Slow <= 113 < Average <= 255 < Best-seller
+
+Accuracy (test) = 62.50%   Macro F1 = 0.620
+
+Class        Precision   Recall     F1  Support
+Slow              0.78     0.69   0.73      148
+Average           0.41     0.47   0.43      118
+Best-seller       0.69     0.69   0.69      134
